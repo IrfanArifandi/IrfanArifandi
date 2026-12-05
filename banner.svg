@@ -150,7 +150,7 @@
     </g>
 
     <!-- bottom bar -->
-    <text class="small" x="36" y="388">&#169; IRFAN ARIFANDI</text>
+  
 
     <circle cx="852" cy="380" r="19" fill="url(#pill)" stroke="#fff" stroke-opacity="0.12"/>
     <path class="arrow" d="M852 388 V372 M845 378 L852 371 L859 378" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
