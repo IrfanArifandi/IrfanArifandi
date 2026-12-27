@@ -7,7 +7,7 @@
 
 <br/><br/>
 
-<img src="./repos-heading.svg" alt="selected repos" width="100%" />
+<img src="./repo-heading.svg" alt="selected repos" width="100%" />
 
 <a href="https://github.com/IrfanArifandi/Pesan.in-Sistem-Pemesanan-Antrean-Berbasis-QR-Code-"><img src="./repo-pesanin.svg" alt="Pesan.in" width="49%" /></a>
 <a href="https://github.com/IrfanArifandi/Dashboard-Analitik-Keuangan-Manajemen-Langganan-Kova"><img src="./repo-kova.svg" alt="Kova" width="49%" /></a>
