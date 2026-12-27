@@ -1,0 +1,159 @@
+<svg width="900" height="420" viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Irfan Arifandi - Front End and Web Developer" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <clipPath id="frame"><rect width="900" height="420" rx="18"/></clipPath>
+    <clipPath id="bandclip"><rect x="-40" y="40" width="980" height="36"/></clipPath>
+
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#fff"/>
+      <stop offset="0.7" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridmask"><rect width="900" height="420" fill="url(#fade)"/></mask>
+
+    <radialGradient id="aurora" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.38"/>
+      <stop offset="0.45" stop-color="#a855f7" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+
+    <linearGradient id="giant" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.12"/>
+      <stop offset="0.6" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.015"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0b0e" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#0b0b0e" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#0b0b0e" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    text { font-family: 'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .breathe { transform-box: fill-box; transform-origin: center; animation: breathe 8s ease-in-out infinite alternate; }
+    @keyframes breathe { from { transform: scale(1); opacity: .6; } to { transform: scale(1.1); opacity: 1; } }
+
+    .marquee { animation: marquee 40s linear infinite; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-975.2px); } }
+    .mtext { font-size: 11px; font-weight: 800; letter-spacing: 3px; fill: #a1a1aa; }
+    .star { fill: #818cf8; fill-opacity: .7; }
+    .star:nth-of-type(even) { fill: #c084fc; }
+
+    .rise { opacity: 0; animation: rise 1.2s cubic-bezier(.16,1,.3,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+    .d1 { animation-delay: .2s; } .d2 { animation-delay: .4s; } .d3 { animation-delay: .6s; }
+
+    .float { animation: float 4s ease-in-out infinite; }
+    .f2 { animation-delay: -1.3s; } .f3 { animation-delay: -2.6s; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+    .arrow { animation: arrow 2.4s ease-in-out infinite; }
+    @keyframes arrow { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+
+    .small { font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: #71717a; }
+    .pilltxt { font-size: 13px; font-weight: 700; fill: #e4e4e7; }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="420" fill="#09090b"/>
+
+    <!-- aurora + grid -->
+    <ellipse class="breathe" cx="450" cy="210" rx="360" ry="130" fill="url(#aurora)" filter="url(#blur)"/>
+    <rect width="900" height="420" fill="url(#grid)" mask="url(#gridmask)"/>
+
+    <!-- giant background text -->
+    <g class="rise">
+      <text x="450" y="420" text-anchor="middle" font-size="250" font-weight="900" letter-spacing="-12"
+            fill="url(#giant)" stroke="#fff" stroke-opacity="0.07" stroke-width="1">IRFAN</text>
+    </g>
+
+    <!-- diagonal marquee -->
+    <g transform="rotate(-2 450 58)">
+      <rect x="-40" y="40" width="980" height="36" fill="url(#band)"/>
+      <line x1="-40" y1="40" x2="940" y2="40" stroke="#fff" stroke-opacity="0.1"/>
+      <line x1="-40" y1="76" x2="940" y2="76" stroke="#fff" stroke-opacity="0.1"/>
+      <g clip-path="url(#bandclip)">
+        <g class="marquee mtext">
+      <text x="0.0" y="62" textLength="178.6" lengthAdjust="spacing">FRONT END DEVELOPER</text>
+      <path d="M206.6 54 L208.8 59.8 L214.6 62 L208.8 64.2 L206.6 70 L204.4 64.2 L198.6 62 L204.4 59.8Z" class="star"/>
+      <text x="234.6" y="62" textLength="141.0" lengthAdjust="spacing">WEB DEVELOPMENT</text>
+      <path d="M403.6 54 L405.8 59.8 L411.6 62 L405.8 64.2 L403.6 70 L401.4 64.2 L395.6 62 L401.4 59.8Z" class="star"/>
+      <text x="431.6" y="62" textLength="94.0" lengthAdjust="spacing">TYPESCRIPT</text>
+      <path d="M553.6 54 L555.8 59.8 L561.6 62 L555.8 64.2 L553.6 70 L551.4 64.2 L545.6 62 L551.4 59.8Z" class="star"/>
+      <text x="581.6" y="62" textLength="47.0" lengthAdjust="spacing">REACT</text>
+      <path d="M656.6 54 L658.8 59.8 L664.6 62 L658.8 64.2 L656.6 70 L654.4 64.2 L648.6 62 L654.4 59.8Z" class="star"/>
+      <text x="684.6" y="62" textLength="65.8" lengthAdjust="spacing">NEXT.JS</text>
+      <path d="M778.4 54 L780.6 59.8 L786.4 62 L780.6 64.2 L778.4 70 L776.2 64.2 L770.4 62 L776.2 59.8Z" class="star"/>
+      <text x="806.4" y="62" textLength="112.8" lengthAdjust="spacing">TAILWIND CSS</text>
+      <path d="M947.2 54 L949.4 59.8 L955.2 62 L949.4 64.2 L947.2 70 L945.0 64.2 L939.2 62 L945.0 59.8Z" class="star"/>
+      <text x="975.2" y="62" textLength="178.6" lengthAdjust="spacing">FRONT END DEVELOPER</text>
+      <path d="M1181.8 54 L1184.0 59.8 L1189.8 62 L1184.0 64.2 L1181.8 70 L1179.6 64.2 L1173.8 62 L1179.6 59.8Z" class="star"/>
+      <text x="1209.8" y="62" textLength="141.0" lengthAdjust="spacing">WEB DEVELOPMENT</text>
+      <path d="M1378.8 54 L1381.0 59.8 L1386.8 62 L1381.0 64.2 L1378.8 70 L1376.6 64.2 L1370.8 62 L1376.6 59.8Z" class="star"/>
+      <text x="1406.8" y="62" textLength="94.0" lengthAdjust="spacing">TYPESCRIPT</text>
+      <path d="M1528.8 54 L1531.0 59.8 L1536.8 62 L1531.0 64.2 L1528.8 70 L1526.6 64.2 L1520.8 62 L1526.6 59.8Z" class="star"/>
+      <text x="1556.8" y="62" textLength="47.0" lengthAdjust="spacing">REACT</text>
+      <path d="M1631.8 54 L1634.0 59.8 L1639.8 62 L1634.0 64.2 L1631.8 70 L1629.6 64.2 L1623.8 62 L1629.6 59.8Z" class="star"/>
+      <text x="1659.8" y="62" textLength="65.8" lengthAdjust="spacing">NEXT.JS</text>
+      <path d="M1753.6 54 L1755.8 59.8 L1761.6 62 L1755.8 64.2 L1753.6 70 L1751.4 64.2 L1745.6 62 L1751.4 59.8Z" class="star"/>
+      <text x="1781.6" y="62" textLength="112.8" lengthAdjust="spacing">TAILWIND CSS</text>
+      <path d="M1922.4 54 L1924.6 59.8 L1930.4 62 L1924.6 64.2 L1922.4 70 L1920.2 64.2 L1914.4 62 L1920.2 59.8Z" class="star"/>
+      <text x="1950.4" y="62" textLength="178.6" lengthAdjust="spacing">FRONT END DEVELOPER</text>
+      <path d="M2157.0 54 L2159.2 59.8 L2165.0 62 L2159.2 64.2 L2157.0 70 L2154.8 64.2 L2149.0 62 L2154.8 59.8Z" class="star"/>
+      <text x="2185.0" y="62" textLength="141.0" lengthAdjust="spacing">WEB DEVELOPMENT</text>
+      <path d="M2354.0 54 L2356.2 59.8 L2362.0 62 L2356.2 64.2 L2354.0 70 L2351.8 64.2 L2346.0 62 L2351.8 59.8Z" class="star"/>
+      <text x="2382.0" y="62" textLength="94.0" lengthAdjust="spacing">TYPESCRIPT</text>
+      <path d="M2504.0 54 L2506.2 59.8 L2512.0 62 L2506.2 64.2 L2504.0 70 L2501.8 64.2 L2496.0 62 L2501.8 59.8Z" class="star"/>
+      <text x="2532.0" y="62" textLength="47.0" lengthAdjust="spacing">REACT</text>
+      <path d="M2607.0 54 L2609.2 59.8 L2615.0 62 L2609.2 64.2 L2607.0 70 L2604.8 64.2 L2599.0 62 L2604.8 59.8Z" class="star"/>
+      <text x="2635.0" y="62" textLength="65.8" lengthAdjust="spacing">NEXT.JS</text>
+      <path d="M2728.8 54 L2731.0 59.8 L2736.8 62 L2731.0 64.2 L2728.8 70 L2726.6 64.2 L2720.8 62 L2726.6 59.8Z" class="star"/>
+      <text x="2756.8" y="62" textLength="112.8" lengthAdjust="spacing">TAILWIND CSS</text>
+      <path d="M2897.6 54 L2899.8 59.8 L2905.6 62 L2899.8 64.2 L2897.6 70 L2895.4 64.2 L2889.6 62 L2895.4 59.8Z" class="star"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- heading -->
+    <g class="rise d1">
+      <text x="450" y="195" text-anchor="middle" font-size="46" font-weight="800" letter-spacing="-1.5" fill="url(#metal)">Let&#8217;s build something</text>
+    </g>
+    <g class="rise d2">
+      <text x="450" y="224" text-anchor="middle" font-size="13" font-weight="500" fill="#a1a1aa">Front End &amp; Web Developer &#183; TypeScript &#183; React &#183; Next.js</text>
+    </g>
+
+    <!-- glass pills -->
+    <g class="rise d3">
+      <g class="float">
+        <rect x="254" y="254" width="120" height="40" rx="20" fill="url(#pill)" stroke="#fff" stroke-opacity="0.12"/>
+        <text class="pilltxt" x="314" y="279" text-anchor="middle">GitHub</text>
+      </g>
+      <g class="float f2">
+        <rect x="390" y="254" width="120" height="40" rx="20" fill="url(#pill)" stroke="#fff" stroke-opacity="0.12"/>
+        <text class="pilltxt" x="450" y="279" text-anchor="middle">Instagram</text>
+      </g>
+      <g class="float f3">
+        <rect x="526" y="254" width="120" height="40" rx="20" fill="url(#pill)" stroke="#fff" stroke-opacity="0.12"/>
+        <text class="pilltxt" x="586" y="279" text-anchor="middle">Email</text>
+      </g>
+    </g>
+
+    <!-- bottom bar -->
+    <text class="small" x="36" y="388">&#169; 2026 IRFAN ARIFANDI</text>
+
+    <circle cx="852" cy="380" r="19" fill="url(#pill)" stroke="#fff" stroke-opacity="0.12"/>
+    <path class="arrow" d="M852 388 V372 M845 378 L852 371 L859 378" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="419" rx="18" fill="none" stroke="#27272a"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplZmQ1OTQzYi0zOTNlLTQ3NTctOWUwNy0wOGQ2ZDMyNzljOGEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFz06MNZVyUJFAzOqYatqGYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4NGIyYzFlYi1jNmUxLTQyNTMtYmU4MS1iZjY3MzdhNjdlNjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoMHTUWe21zJ9BuGllVVVkJwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqUNwKiDeQy7nl3sO6vQHdWXWJ8Q0RtUI/uaQMMi3LnOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAxjDHXQWG3eCR6zaJzWM6YAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINPkT04kzS2EzkG/5dXMFvMHWYsAk6wUSRV0nAOHzuTqZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSgaZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVmZDU5NDNiLTM5M2UtNDc1Ny05ZTA3LTA4ZDZkMzI3OWM4YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjFhMzIyNzY0LWNiZmEtNGM1Yi1hYWZkLTFjN2QwMjI3OTQ2MnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCpQ3AqIN5DLueXew7q9Ad1ZdYnxDRG1Qj+5pAwyLcuc6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg5hxBjZHMIaeXUW8nYdRZjpqJ3ZfqKTlrG/kAZmNvXgqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggTBKJ77A2JVxww+f6XJMAojE3xRT1XGqp1+Jdmfwycnh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJHZ3b5jFN/JhxFK9yy2HGMbRxG3wEfITAFmV2COoWJZIB9QHIAuawoelL9no+OkISJV43nIJpcwBU6t3fFI2pk=</c2pa:manifest></metadata></svg>
