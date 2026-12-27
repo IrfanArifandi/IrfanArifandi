@@ -2,7 +2,7 @@
 
 <br/><br/>
 
-<img src="./activity-heading.svg" alt="github activity" width="100%" />
+<img src="./activity.svg" alt="github activity" width="100%" />
 <img src="./activity.svg" alt="GitHub stats" width="100%" />
 
 <br/><br/>
